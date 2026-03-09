@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nike Clone – Just Do It</title>
+  <meta name="description" content="Nike Clone – Shop the latest shoes, clothing and accessories. Just Do It." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="announcement-bar">
+    <p>Free Shipping on Orders Over ₹14,000 &nbsp;|&nbsp; <a href="#">Shop Now</a></p>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#" class="logo" aria-label="Nike Home">
+        <svg height="24" width="72" fill="currentColor" viewBox="0 0 69.7 30.8">
+          <path d="M13.2 30.8C5.9 30.8.5 27.4 0 20.9h8.6c.6 3.3 2.6 4.4 5 4.4 2.6 0 4.2-1.3 4.2-3.2 0-5.8-17-2.5-17-14C.8 3.4 5.5 0 12.4 0c6.8 0 11.5 3.4 12.1 9.6H16c-.3-2.6-2-3.8-4.2-3.8-2.2 0-3.6 1.1-3.6 3 0 5.5 17 2.2 17 13.8 0 5.3-4.4 8.2-12 8.2zm22.3-.6h-8.2V1h8.2v5.7l7.4-5.7h10.2l-10 7.8 10.8 21.4h-9.6l-6.6-14-2.2 1.6v12.4zm24.7 0h-8.2V1h8.2v12l7.6-12h9.6l-9.4 13.2 10 16h-9.8L62 20.6l-1.8 2.4v7.2z"
+          ></path>
+        </svg>
+        <!-- Simpler swoosh logo -->
+        <svg class="swoosh" height="22" width="64" viewBox="0 0 69 30" fill="currentColor">
+          <path d="M68.9 1.6C54.7 9.5 36.7 20 21 26.4 12.4 29.8 5.7 30.6 2.5 28c-3.5-3 .8-10 5.6-16.8L0 14.4c-1 9.8 4 16.4 13.6 16.4C26 30.8 47.4 18 69 1.6h-.1z" />
+        </svg>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="nav-link active">New & Featured</a></li>
+        <li><a href="#" class="nav-link">Men</a></li>
+        <li><a href="#" class="nav-link">Women</a></li>
+        <li><a href="#" class="nav-link">Kids</a></li>
+        <li><a href="#" class="nav-link">Sale</a></li>
+      </ul>
+
+      <!-- Right Actions -->
+      <div class="nav-actions">
+        <div class="search-box" id="searchBox">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Search" id="searchInput" />
+        </div>
+        <button class="icon-btn" aria-label="Favorites" id="favBtn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Cart" id="cartBtn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle" data-animate="fade-up">Nike Air Max 2026</p>
+      <h1 class="hero-title" data-animate="fade-up" data-delay="100">JUST DO IT.</h1>
+      <p class="hero-desc" data-animate="fade-up" data-delay="200">Engineered to the exact specifications of championship athletes. Feel the future of motion.</p>
+      <div class="hero-cta" data-animate="fade-up" data-delay="300">
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <a href="#featured" class="btn btn-outline">Explore</a>
+      </div>
+    </div>
+    <div class="hero-image" data-animate="zoom-in">
+      <img src="images/hero-shoe.png" alt="Nike Air Max 2026" id="heroShoe" />
+    </div>
+    <div class="hero-stats">
+      <div class="stat" data-animate="fade-up" data-delay="400">
+        <span class="stat-number" data-count="50">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Years of Innovation</span>
+      </div>
+      <div class="stat" data-animate="fade-up" data-delay="500">
+        <span class="stat-number" data-count="1100">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Store Locations</span>
+      </div>
+      <div class="stat" data-animate="fade-up" data-delay="600">
+        <span class="stat-number" data-count="75">0</span><span class="stat-suffix">K+</span>
+        <span class="stat-label">Athletes Worldwide</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED BANNER ===== -->
+  <section class="featured-banner" id="featured">
+    <div class="featured-overlay"></div>
+    <img src="images/runner-banner.png" alt="Nike Runner" class="featured-bg" />
+    <div class="featured-content" data-animate="fade-up">
+      <span class="featured-tag">Featured</span>
+      <h2>RUN WITH PURPOSE</h2>
+      <p>Built for those who push beyond the possible. The new Nike Pegasus 42 redefines what a running shoe can be.</p>
+      <a href="#" class="btn btn-primary">Shop Running</a>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="products" id="products">
+    <div class="section-header" data-animate="fade-up">
+      <h2>Popular Right Now</h2>
+      <div class="section-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="running">Running</button>
+        <button class="tab" data-filter="lifestyle">Lifestyle</button>
+        <button class="tab" data-filter="basketball">Basketball</button>
+      </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Product 1 -->
+      <div class="product-card" data-category="running" data-animate="fade-up">
+        <div class="product-badge">New</div>
+        <button class="product-fav" aria-label="Add to favorites">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <div class="product-image">
+          <img src="images/product-1.png" alt="Nike Pegasus 42" />
+        </div>
+        <div class="product-info">
+          <span class="product-tag">Just In</span>
+          <h3>Nike Pegasus 42</h3>
+          <p class="product-category">Men's Running Shoes</p>
+          <div class="product-colors">
+            <span class="color-dot" style="background:#e74c3c"></span>
+            <span class="color-dot" style="background:#2c3e50"></span>
+            <span class="color-dot" style="background:#ecf0f1"></span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹11,495</span>
+            <button class="add-to-cart-btn" data-name="Nike Pegasus 42" data-price="11495">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card" data-category="basketball" data-animate="fade-up" data-delay="100">
+        <div class="product-badge sale">-20%</div>
+        <button class="product-fav" aria-label="Add to favorites">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <div class="product-image">
+          <img src="images/product-2.png" alt="Nike LeBron XXI" />
+        </div>
+        <div class="product-info">
+          <span class="product-tag sale-tag">On Sale</span>
+          <h3>Nike LeBron XXI</h3>
+          <p class="product-category">Basketball Shoes</p>
+          <div class="product-colors">
+            <span class="color-dot" style="background:#2980b9"></span>
+            <span class="color-dot" style="background:#ecf0f1"></span>
+          </div>
+          <div class="product-footer">
+            <div>
+              <span class="product-price">₹13,995</span>
+              <span class="product-price-old">₹17,495</span>
+            </div>
+            <button class="add-to-cart-btn" data-name="Nike LeBron XXI" data-price="13995">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card" data-category="lifestyle" data-animate="fade-up" data-delay="200">
+        <button class="product-fav" aria-label="Add to favorites">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <div class="product-image">
+          <img src="images/product-3.png" alt="Nike Air Force 1 '07" />
+        </div>
+        <div class="product-info">
+          <span class="product-tag">Bestseller</span>
+          <h3>Nike Air Force 1 '07</h3>
+          <p class="product-category">Lifestyle Shoes</p>
+          <div class="product-colors">
+            <span class="color-dot" style="background:#ecf0f1"></span>
+            <span class="color-dot" style="background:#27ae60"></span>
+            <span class="color-dot" style="background:#2c3e50"></span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹8,195</span>
+            <button class="add-to-cart-btn" data-name="Nike Air Force 1" data-price="8195">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card" data-category="lifestyle" data-animate="fade-up" data-delay="300">
+        <div class="product-badge">Trending</div>
+        <button class="product-fav" aria-label="Add to favorites">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <div class="product-image">
+          <img src="images/product-4.png" alt="Nike Dunk Low Retro" />
+        </div>
+        <div class="product-info">
+          <span class="product-tag">Popular</span>
+          <h3>Nike Dunk Low Retro</h3>
+          <p class="product-category">Men's Shoes</p>
+          <div class="product-colors">
+            <span class="color-dot" style="background:#f1c40f"></span>
+            <span class="color-dot" style="background:#2c3e50"></span>
+          </div>
+          <div class="product-footer">
+            <span class="product-price">₹9,695</span>
+            <button class="add-to-cart-btn" data-name="Nike Dunk Low Retro" data-price="9695">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES SECTION ===== -->
+  <section class="categories" id="categories">
+    <div class="section-header" data-animate="fade-up">
+      <h2>Shop by Category</h2>
+    </div>
+    <div class="categories-grid">
+      <a href="#" class="category-card" data-animate="fade-up">
+        <div class="category-icon">👟</div>
+        <h3>Running</h3>
+        <p>Performance shoes built for speed</p>
+        <span class="category-arrow">→</span>
+      </a>
+      <a href="#" class="category-card" data-animate="fade-up" data-delay="100">
+        <div class="category-icon">🏀</div>
+        <h3>Basketball</h3>
+        <p>Court-ready kicks for every game</p>
+        <span class="category-arrow">→</span>
+      </a>
+      <a href="#" class="category-card" data-animate="fade-up" data-delay="200">
+        <div class="category-icon">🏃</div>
+        <h3>Training</h3>
+        <p>Gear for your toughest workouts</p>
+        <span class="category-arrow">→</span>
+      </a>
+      <a href="#" class="category-card" data-animate="fade-up" data-delay="300">
+        <div class="category-icon">👕</div>
+        <h3>Lifestyle</h3>
+        <p>Casual styles for everyday wear</p>
+        <span class="category-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== MEMBERSHIP CTA ===== -->
+  <section class="membership" id="membership">
+    <div class="membership-glow"></div>
+    <div class="membership-content" data-animate="fade-up">
+      <h2>BECOME A MEMBER</h2>
+      <p>Sign up for free. Join the community and unlock exclusive deals, member-only products, and the best of Nike.</p>
+      <div class="membership-perks">
+        <div class="perk">
+          <span class="perk-icon">🚚</span>
+          <span>Free Shipping</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon">🎁</span>
+          <span>Birthday Rewards</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon">⚡</span>
+          <span>Early Access</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon">🏷️</span>
+          <span>Member Exclusives</span>
+        </div>
+      </div>
+      <a href="#" class="btn btn-primary btn-large">Join Us</a>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter" data-animate="fade-up">
+    <div class="newsletter-container">
+      <h3>Stay Updated</h3>
+      <p>Get the latest drops and exclusive offers delivered to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#">Shoes</a></li>
+            <li><a href="#">Clothing</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Sale</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Sports</h4>
+          <ul>
+            <li><a href="#">Running</a></li>
+            <li><a href="#">Basketball</a></li>
+            <li><a href="#">Football</a></li>
+            <li><a href="#">Training</a></li>
+            <li><a href="#">Tennis</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Get Help</a></li>
+            <li><a href="#">Order Status</a></li>
+            <li><a href="#">Delivery</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Nike</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Investors</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon fill="#111" points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+        </div>
+        <p class="footer-copy">© 2026 Nike, Inc. All Rights Reserved. (Clone for educational purposes)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <a href="#" class="btn btn-primary btn-block">Checkout</a>
+    </div>
+  </aside>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
